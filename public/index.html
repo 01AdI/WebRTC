@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>WebRTC Call</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <link rel="stylesheet" href="style.css" />
+  <script src="/socket.io/socket.io.js"></script>
+</head>
+
+<body>
+  <div class="app">
+
+    <!-- VIDEO STAGE -->
+    <div class="video-area">
+      <video id="remoteVideo" autoplay playsinline></video>
+      <video id="localVideo" autoplay muted playsinline></video>
+
+      <!-- Incoming Call -->
+      <div id="incomingCall" class="incoming hidden">
+        <span>Incoming call...</span>
+        <button id="acceptBtn">Accept</button>
+        <button id="rejectBtn">Reject</button>
+      </div>
+    </div>
+
+    <!-- CONTROLS -->
+    <div class="controls">
+      <button id="startBtn">Start Camera</button>
+      <button id="callBtn" disabled>Call</button>
+      <button id="hangupBtn" disabled>Hang Up</button>
+    </div>
+
+  </div>
+
+  <script src="./WebRTC.js"></script>
+</body>
+</html>
